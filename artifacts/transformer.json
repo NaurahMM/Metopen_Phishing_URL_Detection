@@ -1,0 +1,9 @@
+{
+  "model": "Transformer (distilbert-base-uncased)",
+  "precision": 0.9942,
+  "recall": 0.9714,
+  "f1": 0.9827,
+  "pr_auc": 0.998,
+  "latency_ms_batch": 117073.75,
+  "latency_ms_item": 0.7883
+}

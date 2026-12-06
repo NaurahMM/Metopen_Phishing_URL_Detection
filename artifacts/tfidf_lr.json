@@ -1,0 +1,9 @@
+{
+  "model": "TF-IDF + LogisticRegression",
+  "precision": 0.9567,
+  "recall": 0.9657,
+  "f1": 0.9612,
+  "pr_auc": 0.9903,
+  "latency_ms_batch": 21380.77,
+  "latency_ms_item": 0.144
+}
