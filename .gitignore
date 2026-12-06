@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# Google Colab
+content/
+
+# Dataset
+*.csv
+*.zip
+*.parquet
+
+# Model checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Temporary files
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
